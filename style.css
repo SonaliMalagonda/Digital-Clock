@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Libertinus Sans',sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    place-content: center;
+    background: linear-gradient(20deg, rgb(234, 219, 219), rgb(143, 140, 140));
+}
+.container{
+    width: 350px;
+    padding: 30px;
+    background: hsl(0, 38%, 91%);
+    border-radius: 10px;
+    box-shadow: 4px 8px 20px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+    backdrop-filter: blur(15px);
+}
+    
+.container .icon-wrapper{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.container .icon-wrapper i{
+    font-size: 2em;
+    color: lightcoral;
+    text-shadow: 1px 3px 10px rgb(238, 142, 142);
+}
+.container .time-wrapper{
+    display: flex;
+    align-items: end;
+    justify-content: start;
+    gap: 5px;
+}
+.container .time-wrapper p{
+    font-size: 0.9em;
+    font-weight: bold;
+    background: lightcoral;
+    color: transparent;
+    background-clip: text;
+    text-shadow: 1px 3px 10px rgb(238, 142, 142);
+}
+.container .date-time{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+}
+
+.container .date-time p{
+    font-size: 1em;
+    font-weight: bold;
+    color: lightcoral;
+    text-shadow: 1px 3px 10px rgb(238, 142, 142);
+}
+.container h1{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: lightcoral;
+    letter-spacing: 4px;
+    letter-spacing: 3px;
+    text-shadow: 1px 3px 10px rgb(240, 142, 142);
+    margin-bottom: 5px;
+}
+
